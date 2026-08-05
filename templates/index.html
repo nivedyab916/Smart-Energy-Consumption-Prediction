@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Smart Energy Consumption Prediction</title>
+
+<link rel="stylesheet"
+href="{{url_for('static',filename='style.css')}}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>⚡ Smart Energy Consumption Prediction</h1>
+
+<p class="subtitle">
+Predict household energy usage using Machine Learning
+</p>
+
+<form action="/predict" method="POST">
+
+<input type="number" step="0.1" name="T_out"
+placeholder="Outside Temperature">
+
+<input type="number" step="0.1" name="RH_out"
+placeholder="Outside Humidity">
+
+<input type="number" step="0.1" name="Windspeed"
+placeholder="Wind Speed">
+
+<input type="number" step="0.1" name="Pressure"
+placeholder="Pressure (mm Hg)">
+
+<input type="number" step="0.1" name="T1"
+placeholder="Indoor Temperature">
+
+<input type="number" step="0.1" name="RH_1"
+placeholder="Indoor Humidity">
+
+<input type="number" step="0.1" name="Visibility"
+placeholder="Visibility">
+
+<input type="number" step="0.1" name="Tdewpoint"
+placeholder="Dew Point">
+
+<button>Predict</button>
+
+</form>
+
+{% if prediction %}
+
+<div class="result">
+
+<h2>Predicted Energy Consumption</h2>
+
+<h1>{{prediction}} Wh</h1>
+
+<h3>{{advice}}</h3>
+
+</div>
+
+{% endif %}
+
+</div>
+
+</body>
+
+</html>
