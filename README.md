@@ -3,6 +3,11 @@
 ## Overview
 A Machine Learning web application that predicts household energy consumption using environmental conditions.
 
+## 🌐 Live Demo
+
+🚀 **Deployed Application:**  
+https://smart-energy-consumption-prediction-pfjp.onrender.com/
+
 ## Features
 - Predict energy consumption
 - Random Forest Regression model
